@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>Saṃpuṭatilaka (Uttaratantra of the Saṃpuṭatantra)</title>
+				<editor>Ryan Conlon</editor>
+			</titleStmt>
+			<publicationStmt>
+				<p>Working edition and translation prepared for 84000.</p>
+			</publicationStmt>
+			<sourceDesc>
+				<msDesc xml:lang="en">
+					<msIdentifier>
+						<idno type="siglum">EdC</idno>
+					</msIdentifier>
+				</msDesc>
+				<listWit>
+					<witness xml:id="EdC" source="ed-rc-sanskrit.xml">
+						<abbr>EdC</abbr>
+						<expan>Saṃpuṭatilaka (Uttaratantra of the Saṃpuṭatantra)</expan>
+					</witness>
+					<witness xml:id="B" source="witnesses/ms-b.xml">
+						<abbr>B</abbr>
+						<expan>Saṃpuṭatilaka (Asiatic Society of Bengal, no. 3828)</expan>
+						<listWit>
+							<witness xml:id="Bac" n="ac">
+								<abbr>Bac</abbr>
+								<expan>Saṃpuṭatilaka (Asiatic Society of Bengal, no. 3828) [ante correctionem]</expan>
+							</witness>
+							<witness xml:id="Bpc" n="pc">
+								<abbr>Bpc</abbr>
+								<expan>Saṃpuṭatilaka (Asiatic Society of Bengal, no. 3828) [post correctionem]</expan>
+							</witness>
+						</listWit>
+					</witness>
+					<witness xml:id="W" source="witnesses/ms-w.xml">
+						<abbr>W</abbr>
+						<expan>Saṃpuṭatilaka (Wellcome ε 2)</expan>
+						<listWit>
+							<witness xml:id="Wac" n="ac">
+								<abbr>Wac</abbr>
+								<expan>Saṃpuṭatilaka (Wellcome ε 2) [ante correctionem]</expan>
+							</witness>
+							<witness xml:id="Wpc" n="pc">
+								<abbr>Wpc</abbr>
+								<expan>Saṃpuṭatilaka (Wellcome ε 2) [post correctionem]</expan>
+							</witness>
+						</listWit>
+					</witness>
+					<witness xml:id="K" source="witnesses/ms-k.xml">
+						<abbr>K</abbr>
+						<expan>Saṃpuṭatilaka (NAK 3/323)</expan>
+					</witness>
+					<witness xml:id="L" source="ms-l.xml">
+						<abbr>L</abbr>
+						<expan>Saṃpuṭatilaka (RAS Hodgson 37)</expan>
+						<listWit>
+							<witness xml:id="Lac" n="ac">
+								<abbr>Lac</abbr>
+								<expan>Saṃpuṭatilaka (RAS Hodgson 37) [ante correctionem]</expan>
+							</witness>
+							<witness xml:id="Lpc" n="pc">
+								<abbr>Lpc</abbr>
+								<expan>Saṃpuṭatilaka (RAS Hodgson 37) [post correctionem]</expan>
+							</witness>
+						</listWit>
+					</witness>
+				</listWit>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text xml:lang="sa-Latn-t-sa-Deva" type="edition">
+		<body>
+			<div type="section" n="1">
+				<div type="unit" xml:id="u1.000">
+					<p>atha te vajragarbhapramukhā mahābodhisatvāḥ punar api pūjāṃ kṛtvā praṇipatyaivam āhuḥ—</p>
+				</div>
+				<div type="unit" xml:id="u1.001">
+					<lg>
+						<l>prakaṭaṃ kathitaṃ samyak tilake tilakārthanirṇayam |</l>
+						<l>ātmamadhye svayaṃbhūtvāt svayaṃbhūs tena kathyate || 1 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.002">
+					<lg>
+						<l>svayaṃbhūr iti mahābhūtārtha anumeyatvāt |</l>
+						<l>evaṃ svayaṃbhū bhagavān eka evādhidaivataḥ || 2 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.003">
+					<lg>
+						<l>adhidaivata iti pūrvanirdiṣṭā dhātavaḥ |</l>
+						<l>teṣāṃ madhye śreṣṭhatamam iti pradhānarūpeṇa || 3 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.004">
+					<lg>
+						<l>
+							<quote>rahasye parame ramye sarvātmani sadā sthitaḥ |</quote>
+						</l>
+						<l>iti katham bhagavan?</l>
+						<l>
+							<quote>sarvabuddhasamāyogaḍākinījālasaṃvaraḥ |</quote>
+						</l>
+						<l>anyatra |</l>
+						<l>kathaṃ kena prakāreṇa saṃvaram paramaṃ hitaṃ || 4 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.005">
+					<lg>
+						<l>gauṇyarahasyaṃ śabdarahasyaṃ ca guṇaṃ kīrtitaṃ |</l>
+						<l>vajriṇeti gauṇyam iti heyaṃ lokaparame ramye garhitaṃ |</l>
+						<l>śabdarahasyam iti mlecchitakaṃ || 5 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.006">
+					<lg>
+						<l>asau jñeyaṃ tu pratyakṣaṃ bāhyānusāram eva ca |</l>
+						<l>anumānagauṇyaśabdena yadā cittaṃ na dṛsyate |</l>
+						<l>cittam iti guṇaguṇī ucyate || 6 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.007">
+					<quote>
+						<lg>
+							<l>rahasye parame ramye sarvātmani sadā sthitaḥ || 8 ||</l>
+						</lg>
+					</quote>
+				</div>
+				<div type="unit" xml:id="u1.008">
+					<lg>
+						<l>rahasyam etasya bhavaṃ dharmatā |</l>
+						<l>tatra sarvātmani sarvaprakāreṇa vyavasthitaḥ |</l>
+						<l>ko 'sau śūnyavajriṇa prītyā saha mānanda iti || 9 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.009">
+					<lg>
+						<l>yadā na dṛśyate cittarūpaṃ nīlādivarṇakam |</l>
+						<l>śrotrādīni na śrūyate |</l>
+						<l>kīdṛsaṃ tadā cittam anumānaṃ tadā kathaṃ bhavet || 9 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.010">
+					<lg>
+						<l>na cānyad dṛsyate ghrāṇaiḥ sugandhi kim amedhyeyo |</l>
+						<l>na ca bāhyaṃ dṛsyate cittaṃ nopabhogais tathā |</l>
+						<l>na rasair madhurais tiktaiḥ sparśebhyas tathaiva ca || 10 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.011">
+					<quote>
+						<lg>
+							<l>rahasye parame ramye sarvātmani sadā sthitaḥ || 11 ||</l>
+						</lg>
+					</quote>
+				</div>
+				<div type="unit" xml:id="u1.012">
+					<lg>
+						<l>anumānena dhyāyanti rahasye idam īdṛśam |</l>
+						<l>yathā lipyakṣaragatajñānam iti anyatra |</l>
+						<l>bhagavan kīdṛsaṃ śabdaṃ daivataṃ kīdṛśaṃ bhavet || 12 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.013">
+					<lg>
+						<l>sarvabuddhaḥ kimarthaṃ hi samāyogaḥ kim ucyate |</l>
+						<l>ḍākinī kasya sajñāto jālaṃ kila kīdṛsaṃ bhavet |</l>
+						<l>saṃvareti kim ākhyātaṃ duścāriṇyas tathaiva ca || 13 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.014">
+					<lg>
+						<l>na rāgaḥ kiṃ tvayā proktaṃ na virāgas tathāparam |</l>
+						<l>madhyamā kasya saṃjñās tu sarvastrīmāyayā katham || 14 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.015">
+					<lg>
+						<l>śūnyatā rūpadhātvādi kim ākhyātā samatvābhiprayojanam |</l>
+						<l>ṣaḍvidhabhūtapūrvaṃ ca viśvapadmapaṭaṃ tathā || 15 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.016">
+					<lg>
+						<l>ālikālimahāmudrā |</l>
+						<l>atattvāśayayogaṃ ca sutattvaṃ kīdṛśaṃ bhavet || 16 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.017">
+					<lg>
+						<l>bāhyamudrā samākhyāhi yogaṃ caiva samāhitam |</l>
+						<l>saṃbuddhacandrasūryāṇām udayaḥ kīdṛso bhavet || 17 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.018">
+					<lg>
+						<l>lekhyam vālekhyaṃ kathaṃ sthāpyaṃ tu maṇḍalam |</l>
+						<l>mantratantrasyāpi tathaiva ca || 18 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.019">
+					<lg>
+						<l>guhyapīṭhan na jānāmi catuṣpadmaviseṣataḥ |</l>
+						<l>kim ātmātmānaṃ cetā cittā cittaṃ tathaiva ca || 19 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.020">
+					<lg>
+						<l>kathaṃ cidrūpaṃ jñāna vijñānaṃ tathaiva ca |</l>
+						<l>kāryakāraṇabhāvaṃ ca dharmadharmī tathaiva ca || 20 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.021">
+					<lg>
+						<l>nadīsrotaḥ kim ākhyātam udadhiś ca viseṣataḥ |</l>
+						<l>nānātvaṃ tvayākhyātaṃ bahutvaṃ kathaṃ nopalabhyate || 21 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.022">
+					<lg>
+						<l>vijñānādi jñānaṃ tvayākhyātaṃ rasāyanaṃ tathaiva ca |</l>
+						<l>ālīḍhādi kathaṃ proktaṃ dhanurvijayaṃ tathāparam || 22 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.023">
+					<lg>
+						<l>kiṃ śabdo gauṇyaṃ mukhyaṃ vā kalpasyāpi kiṃ bhāṣitam |</l>
+						<l>saptatriṃśad bodhimahādharma adhyātmakāyādi tathāparam || 23 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.024">
+					<lg>
+						<l>śrāvakīyaṃ tvayākhyātaṃ tenāpi kim prayojanam |</l>
+						<l>kiṃ vā kāraṇayogena vajrasatvo mahāsukha || 24 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.025">
+					<lg>
+						<l>kimarthaṃ bhakṣitā brahmendreśvaraharis tathā |</l>
+						<l>kāmadevasapatnī ca umādevī sarvāṇi || 25 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.026">
+					<lg>
+						<l>kāmayed dvandvayogena pūrvaṃ ca śaraṇagatāḥ |</l>
+						<l>īdṛśaṃ yatra yuddhaṃ tu rahasyaṃ tatra kīdṛśam || 26 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.027">
+					<lg>
+						<l>paścād uccārayed vākyaṃ mṛṣāvādaḥ sa vajriṇaḥ |</l>
+						<l>buddho 'haṃ vajrasattvo 'haṃ brahmā viṣṇur haraḥ śasī |</l>
+						<l>pūrvaṃ ca kathitam anyat sarvātmani sadā sthitaṃ || 27 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.028">
+					<lg>
+						<l>saumyatvena kathaṃ vajrī krodharūpī kathaṃ bhavet |</l>
+						<l>dharmakāyena kiṃ vā saṃbhogikena ca |</l>
+						<l>nairmāṇikaṃ vajrasūryodayaḥ || 28 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.029">
+					<lg>
+						<l>herukaḥ kīdṛśaḥ proktāḥ padmanartakaḥ kīdṛśaḥ |</l>
+						<l>yamarūpaḥ kathaṃ bhūya paramāśvas tathaiva ca || 29 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.030">
+					<lg>
+						<l>evaṃvidhaṃ proktaṃ saumyānāṃ devatīnāṃ ca |</l>
+						<l>krodhānāṃ tathaiva ca |</l>
+						<l>mlecchitaṃ tvayākhyātaṃ tenāpi kiṃ prayojanam || 30 ||</l>
+					</lg>
+				</div>
+				<div type="unit" xml:id="u1.031">
+					<lg>
+						<l>kiṃ tāvad devatīvākyaṃ kṛtaṃ coddhṛtam |</l>
+						<l>mantravādibhir etat sarvaṃ samākhyāhi vajrasatva yathā tava || 31 ||</l>
+					</lg>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

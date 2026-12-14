@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Saṃpuṭatilaka (RAS Hodgson 37)</title>
+            <respStmt>
+               <resp>Transcribed and encoded by</resp>
+               <persName xml:id="RC">Ryan Conlon</persName>
+            </respStmt>
+         </titleStmt>
+		<publicationStmt>
+            <authority>Ryan Conlon</authority>
+            <idno type="filename">ms-l.xml</idno>
+            <availability status="free">
+               <licence target="https://creativecommons.org/licenses/by-nc/4.0/">
+                  This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+               </licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <settlement>London</settlement>
+                  <repository>
+                     <orgName>Royal Asiatic Society</orgName>
+                  </repository>
+                  <idno type="shelfmark">Hodgson 37</idno>
+
+                	<idno type="siglum">L</idno>
+               </msIdentifier>
+               <msContents class="#STM">
+                  <summary>A palm-leaf manuscript in ornate Newar script (Rañjana).</summary>
+                  <msItem xml:id="msItem-samputatilaka" defective="false">
+                     <locus from="99v3" to="127v3">fol. 99v3–127v3</locus>
+                     <title xml:lang="sa-Latn">Saṃpuṭatilaka</title>
+                     <note>Uttaratantra of the <title xml:lang="sa-Latn">Saṃpuṭodbhava</title>.</note>
+                     <textLang mainLang="sa-Newa-x-ranjana">Sanskrit in Rañjana script</textLang>
+                     <!-- Uncomment as you populate:
+                     <rubric xml:lang="sa-Latn"/>
+                     <incipit xml:lang="sa-Latn"/>
+                     <explicit xml:lang="sa-Latn"/>
+                     <finalRubric xml:lang="sa-Latn"/>
+                     <colophon xml:lang="sa-Latn"/>
+                     -->
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="pothi">
+                     <supportDesc material="palm-leaf">
+                        <extent>
+                           <measure unit="folio" quantity="28">28 folios (fols. 99v–127v)</measure>
+                        </extent>
+                        <foliation>
+                           <p>Original foliation.</p>
+                        </foliation>
+                     </supportDesc>
+                     <layoutDesc>
+                        <layout columns="3" writtenLines="5">
+                           <p>5 lines per side, 3 columns.</p>
+                        </layout>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote scope="sole" script="ranjana" medium="ink">
+                        <p>Ornate Newar (Rañjana) script in black ink.</p>
+                     </handNote>
+                  </handDesc>
+                  <bindingDesc>
+                     <binding>
+                        <p>String</p>
+                     </binding>
+                  </bindingDesc>
+               </physDesc>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <p>IAST transliteration.</p>
+      </encodingDesc>
+      <revisionDesc>
+         <change when="2026-12-14" who="#RC">Established as TEI-encoded XML file (ms-l.xml).</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="sa-Latn">
+      <body>
+<div type="section" n="1">
+	<div type="unit" xml:id="u1.000">
+			<p><milestone n="99v3" unit="fol." facs="31"/>atha te vajragarbhapramukhā mahābodhisatvāḥ pu<lb n="4"/>nar api pūjāṃ kṛtvā praṇipatyaivam āhuḥ ||</p>
+	</div>
+
+	<div type="unit" xml:id="u1.001">
+			<lg>
+				<l>prakaṭaṃ kathitan samyak ti<cb n="1"/>laketi tilakārthanirṇṇayaṃ |</l>
+				<l>ātmamadhyasvayaṃbhūtvāt | svayaṃbhūs te<cb n="2"/>na kathyate |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.002">
+			<lg>
+				<l>svayaṃbhūr iti mahābhūta sarvānapekṣatvāt |</l>
+				<l>ata evaṃ <lb n="5"/>svayaṃbhū bhagavān eka evādhidaivataḥ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.003">
+			<lg>
+				<l>adhidaivata iti pūrvani<cb n="1"/>rddiṣṭā dhātava<add>ḥ</add></l>
+				<l>teṣāṃ madhye sreṣṭhatamam iti | pradhānarūpeṇa</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.004">
+			<lg>
+					<l><quote>rahasya <cb n="2"/>parame ramye sarvātmani sadā sthita iti |</quote></l>
+				<l>katham bhagavan</l>
+					<l><quote>sarvabuddha<pb n="99v" facs="32"/>samāyogaḍākinījālasamvaraḥ |</quote></l>
+				<l>anyatra</l>
+				<l>kathaṅ kena prakāreṇa sa<cb n="1"/>mvaram paramaṃ hitaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.005">
+			<lg>
+				<l>gauṇyarahasyaṃ śabdara<add place="above line/upper margin">ha</add>syañ ca kīrttitaṃ |</l>
+				<l>vajriṇeti <cb n="2"/>| gauṇyam iti heya<unclear>ṃ</unclear> lokaparame ramye garhitaṃ |</l>
+				<l>śabdarahasyam iti <lb n="2"/>mlecchitakaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.006">
+			<lg>
+				<l>asau jñeyaṃ tu pratyakṣaṃ bāhyānusāram eva ca |</l>
+				<l>anumāna<cb n="1"/>gauṇyasabdena yadā cittan na dṛsyate</l>
+								<l>cittam iti guṇaguṇī ucyate <cb n="2"/></l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.007">
+			<quote>
+				<lg>
+					<l>rahasye parame ramy<unclear>e</unclear> sarvātmani sadā sthitaḥ |</l>
+				</lg>
+			</quote>
+	</div>
+
+	<div type="unit" xml:id="u1.008">
+			<lg>
+				<l>rahasyam etasya bhavaṃ <lb n="3"/>dharmatā |</l>
+				<l>tatra sarvātmani sarvaprakāreṇa vyavasthitaḥ |</l>
+				<l>ko sau sūnya<cb n="1"/>vajriṇa prītyā saha mānanda iti |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.009">
+			<lg>
+				<l>yadā na dṛsyate cittarūpa<del rend="cancelled">ā</del>ṃ nī<pc type="line-filler"/><cb n="2"/>lādivarṇṇakaṃ |</l>
+									<l>srotādīni na śrūyate</l>
+				<l>kīdṛsaṃ tadā cittam anumā<lb n="4"/>naṃ tadā kathaṃ bhavet |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.010">
+			<lg>
+				<l>na cānyad dṛsyate ghrāṇaiḥ sugandhi kim amedhya<pc type="line-filler"/><cb n="1"/>yo |</l>
+				<l>na ca bāhyaṃ dṛsyate cittaṃ nābhogais tathā</l>
+				<l>na rasair madhurais tiktaiḥ spa<cb n="2"/>rsebhyas tathaiva ca<del rend="cancelled">ca</del> |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.011">
+			<quote>
+				<lg>
+					<l>rahasye parame ramye sarvātmani sadā sthitaḥ</l>
+				</lg>
+			</quote>
+	</div>
+
+	<div type="unit" xml:id="u1.012">
+			<lg>
+				<l><lb n="5"/>anumānena <unclear reason="could be vyā">dhyā</unclear>yanti raha<unclear reason="upper vowel marker may be rubbed out, making sye">syai</unclear> | idam īdṛsaṃ |</l>
+				<l>yathā lipyakṣaragataṃ <cb n="1"/>jñānam iti anyatra</l>
+				<l>bhagava<del rend="cancelled">ā</del>n kīdṛsaṃ <add place="below line/lower margin">sa<metamark rend="5" function="line-number"/></add>bdaṃ daivataṃ kīdṛśaṃ bhavet |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.013">
+			<lg>
+				<l>sarva<cb n="2"/>buddha kim evaṃ hi samāyogaḥ kim ucyate |</l>
+				<l>ḍākinī kasya sajñā<gap extent="1" unit="akṣara" reason="damage"/><pb n="100v" facs="30"/><unclear reason="appears to be ja extended to jā, but could be ja">jā</unclear>laṃ kila kīdṛsaṃ bhavet |</l>
+				<l>samvareti kim ākhyātaṃ duścāriṇyas tathai<cb n="1"/>va ca |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.014">
+			<lg>
+				<l>na rāga kiṃ tvayā proktan na virāgas tathāparaṃ |</l>
+				<l>madhyamā kasya saṃ<cb n="2"/>jñās tu sarvastrīmāyayā kathaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.015">
+			<lg>
+				<l>śūnyatā rūpadhātvādi kim ākhyā<lb n="2"/>tā samatvābhiprayojanaṃ |</l>
+				<l>ṣaḍvidhabhūtapūr<unclear>va</unclear>ñ ca viśvapadmapaṭaṃ ta<cb n="1"/>thā |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.016">
+			<lg>
+				<l>ālikālimahāmudrā</l>
+				<l>atatvāśayayogañ ca sutatvaṃ kīdṛśaṃ bha<cb n="2"/>vet |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.017">
+			<lg>
+				<l>bāhyamudrā samākhyāhi yogaṃ caivāsamāhitaṃ |</l>
+				<l>saṃbuddhacandra<lb n="3"/>sūryāṇām udaya kīdṛsā bhavate |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.018">
+			<lg>
+				<l>lekhyam vālekhyaṃ kathaṃ sthāpyaṃ tu <unclear>maṃ<cb n="1"/>ṇḍala</unclear>ṃ</l>
+								<l>mantratantrasyāpi tathaiva ca |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.019">
+			<lg>
+				<l>guhyapīṭhan na jānāmi catu<unclear reason="damage">ṣpadma</unclear><cb n="2"/>viseṣataḥ |</l>
+				<l>kim ātmātmāna cetā cittā cittaṃ tathaiva ca |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.020">
+			<lg>
+				<l>kathaṃ <pc type="line-filler"/><lb n="4"/>cidrūpa jñāna vijñānaṃ tathaiva ca |</l>
+				<l>kāraṇaṃ bhāvañ ca dharmmadharmī tathaiva <cb n="1"/>ca |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.021">
+			<lg>
+				<l>nadīsrotaḥ kim ākhyāta udadhiś ca viseṣataḥ |</l>
+				<l>nānātvaṃ tva<cb n="2"/>yākhyātaṃ bahutvaṃ kathaṃ nopalabhyate |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.022">
+			<lg>
+				<l>vijñānādi jñānaṃ tvayākhyā<lb n="5"/>taṃ rasāyanaṃ tathaiva ca |</l>
+				<l>ālīḍhādi kathaṃ proktaṃ dhanurvijayaṃ tathāparaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.023">
+			<lg>
+				<l>kiṃ śabdo gauṇyam mukhyaṃ vā kalpasyāpi hi kiṃ bhāṣitaṃ |</l>
+				<l>saptatriṃ<cb n="2"/>sad bodhimahādharma adhyātmakāyādi tathāparaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.024">
+			<lg>
+				<l>śrāvakīya <pb n="100v" facs="31"/><unclear>tvayā</unclear>khyātaṃ tenāpi kim prayojanaṃ |</l>
+				<l>kiṃ vā kāraṇayogena vajrasa<cb n="1"/>tvo mahāsukha</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.025">
+			<lg>
+				<l>kimarthaṃ bhakṣitā brahmendreśvaraharir yathā</l>
+				<l>kāmadeva<unclear>sa</unclear><pc type="line-filler"/><cb n="2"/>patnī ca umādevī sarvāṇi</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.026">
+			<lg>
+				<l>kāmaye<unclear>d dva</unclear>ndvayogena | pūrvañ ca sara<lb n="2"/>ṇagatāḥ |</l>
+				<l>īdṛśaṃ yatra buddhan tu rahasyaṃ tatra kīdṛśaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.027">
+			<lg>
+				<l>paścād uccāra<cb n="1"/>yed bā<unclear>hya</unclear> mṛṣāvādaḥ sa vajriṇaḥ</l>
+				<l>buddho haṃ vajrasatvo haṃ brahmāviṣṇuha<cb n="2"/>riśasī |</l>
+				<l>pūrvañ ca kathitam anyat sarvātmani sadā sthitaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.028">
+			<lg>
+				<l>saumyatve<lb n="3"/>na kathaṃ vajrī krodharūpī kathaṃ bhavet |</l>
+				<l>harmakāyena kiṃ vā saṃbhogi<cb n="1"/>kena ca</l>
+				<l>nairmāṇikam bāhyam vajrasūryodayaḥ</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.029">
+			<lg>
+				<l>herukaḥ kīdṛśaḥ pro<cb n="2"/>ktāḥ padmanarttakaḥ</l>
+				<l>yamarūpaḥ kathaṃ bhūya paramāśvas tathaiva ca</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.030">
+			<lg>
+				<l><lb n="4"/>evaṃ vividhaṃ proktaṃ saumyānāṃ devatīnāṃ ca</l>
+										<l>krodhānāṃ tathaiva ca |</l>
+				<l>mle<cb n="1"/>cchitaṃ tvayākhyātaṃ tenāpi kiṃ prayojanaṃ |</l>
+			</lg>
+	</div>
+
+	<div type="unit" xml:id="u1.031">
+			<lg>
+				<l>kiṃ tāva devatīvākyaṃ kṛ<cb n="2"/>taṃ coddhṛtaṃ</l>
+				<l>mantravādibhi etat sarvaṃ samākhyāhi vajrasatva yathā <lb n="5"/>tava ||</l>
+			</lg>
+	</div>
+</div> <!-- end of section "questions" -->
+
+	  </body>
+	</text>
+</TEI>
